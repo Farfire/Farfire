@@ -4,7 +4,7 @@ Final-year AI and Computer Science engineering student at CentraleSupélec (4.0 
 
 ## Selected projects
 
-### [Transaction Foundation Models for Fraud Detection · Sia × CentraleSupélec](https://github.com/Farfire/transaction-foundation-models)
+### [Transaction Foundation Models for Fraud Detection](https://github.com/Farfire/transaction-foundation-models)
 Pretrained a 6.15M-parameter causal transformer on **24.4 million synthetic [IBM TabFormer](https://github.com/IBM/TabFormer) transactions** via next-event prediction, then fine-tuned it end to end for card fraud detection. Reached **0.948 ± 0.002 average precision** across 3 seeds on a chronological holdout of 2.44M transactions, outperforming GRU (0.889), engineered-feature CatBoost (0.860), and raw XGBoost (0.210).
 
 **Python · PyTorch · XGBoost · CatBoost**
