@@ -34,6 +34,11 @@ Private full-stack dashboard for AI internship search and networking. Daily pipe
 
 **Next.js · TypeScript · PostgreSQL · Claude API · Inngest**
 
+### [WhatsApp Housing Watcher](https://github.com/Farfire/nyc-housing-watcher)
+Always-on Node.js service deployed on Fly.io that monitors multiple WhatsApp groups via a linked-device client, filters incoming text messages with Gemini Flash-Lite, deduplicates cross-posts, and sends verified Slack alerts. Built with SQLite watermarks, outage catch-up, and daily API spend circuit breakers.
+
+**Node.js · SQLite · Gemini API · Slack API · Docker · Fly.io**
+
 ## Focus
 
 Foundation models, multimodal machine learning, retrieval-augmented generation, temporal modeling, and rigorous evaluation.
